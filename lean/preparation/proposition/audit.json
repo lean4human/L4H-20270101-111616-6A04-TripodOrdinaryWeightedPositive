@@ -1,0 +1,25 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "The initial constant is one and degree one is three. Exact expansion verified all degrees through one hundred.",
+      "clause": "ordinary-weighted",
+      "conclusion": "The coefficient remains nonnegative after multiplying by the product over positive even degrees.",
+      "definitions": "The finite coefficient extractor uses the corresponding side spacing, leading monomial weights and tower factors from the pinned displayed definition.",
+      "dependencies": "Finite truncation leaves the compared coefficients unchanged. Weighted rows use the displayed product with the specified spacing.",
+      "hypotheses": "The coefficient is taken from the stated sign specialization of the source series, with the degree bounds in the exact conjecture.",
+      "nonvacuity": "The stated sign choices can all be substituted in the integer series. The explicitly checked low-degree values give an instance of the intended domain.",
+      "quantifiers": "Every degree of the ordinary two-negative-branch series with positive tower.",
+      "scope_and_credit": "Andrews and El Bachraoui give this exact assertion in the frozen source. The finite checks leave the conjecture's unbounded domain intact.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "c3e1479db47533af643b43e7881eca71d572b0af64c7a6aa178235cef7e4834e",
+  "repository": "lean4human/L4H-20270101-111616-6A04-TripodOrdinaryWeightedPositive",
+  "reviewer_operation": "site-review-c-6p-bWqlVcdMDuLNRrFEuF7xUdBfzwi0f4m53tjKG4",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "The assigned source proposition concerns every degree of the ordinary two-negative-branch series with positive tower. The coefficient remains nonnegative after multiplying by the product over positive even degrees. The initial constant is one and degree one is three. Exact expansion verified all degrees through one hundred. The Lean clause preserves those restrictions and makes the corresponding assertion on integer coefficients.",
+  "source_digest": "68b07c36d2ed21c095b9d274481ea9905d5d400d7841d1e20d939be5a60013e6",
+  "target_id": "proposition"
+}
